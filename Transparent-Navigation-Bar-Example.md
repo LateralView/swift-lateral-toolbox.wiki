@@ -3,7 +3,7 @@ Transparent Navigation Bar Example using swift-lateral-toolbox UIColor extension
 **in AppDelegate.swift :**
 
     func setNavigationBarStyle()
-{
+    {
     UINavigationBar.appearance().tintColor = UIColor.ntrWarmGreyColor()
     UINavigationBar.appearance().titleTextAttributes = [
     NSForegroundColorAttributeName : UIColor.ntrWarmGreyColor(),
@@ -14,7 +14,7 @@ Transparent Navigation Bar Example using swift-lateral-toolbox UIColor extension
     let colorImage = UIColor(white: 1, alpha: 0.6).toImage()
     UINavigationBar.appearance().setBackgroundImage(colorImage!.resizableImageWithCapInsets(
         UIEdgeInsetsMake(0, 0, 0, 0), resizingMode: .Stretch), forBarMetrics: .Default)
-}
+    }
 
 **Notes:**
 
